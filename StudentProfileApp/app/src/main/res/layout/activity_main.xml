@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Chapter 1 &amp; 2 Exam Code Showcase"
+            android:textSize="22sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Chapter 1 Demos"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDemo1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 1.7: Basic ConstraintLayout &amp; TextView" />
+
+        <Button
+            android:id="@+id/btnDemo2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            android:text="Ch 1.8: StudentProfileApp (Visibility &amp; Click)" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Chapter 2 Demos"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <Button
+            android:id="@+id/btnDemo3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: LinearLayout Login Form" />
+
+        <Button
+            android:id="@+id/btnDemo4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: RelativeLayout Login Screen" />
+
+        <Button
+            android:id="@+id/btnDemo5"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: ConstraintLayout Login Screen" />
+
+        <Button
+            android:id="@+id/btnDemo6"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: FrameLayout Image Overlay" />
+
+        <Button
+            android:id="@+id/btnDemo7"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: TableLayout Registration Form" />
+
+        <Button
+            android:id="@+id/btnDemo8"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: GridLayout Dashboard Grid" />
+
+        <Button
+            android:id="@+id/btnDemo9"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: All 9 Common Widgets" />
+
+        <Button
+            android:id="@+id/btnDemo10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: Event Handling (Button &amp; Toast)" />
+
+        <Button
+            android:id="@+id/btnDemo11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: Event Handling (Login Empty Check)" />
+
+        <Button
+            android:id="@+id/btnDemo12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="8dp"
+            android:text="Ch 2.2: 3 Ways to Register a Click Listener" />
+
+        <Button
+            android:id="@+id/btnDemo13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ch 2.2: Responsive UI (dp/sp &amp; ScrollView)" />
+
+    </LinearLayout>
+
+</ScrollView>

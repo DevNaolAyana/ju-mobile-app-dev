@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.StudentProfileApp">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".Ch1HelloWorldActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch1StudentProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2LinearLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2RelativeLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2ConstraintLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2FrameLayoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2TableLayoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2GridLayoutActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2WidgetsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2ButtonToastActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2LoginValidationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2ThreeListenersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Ch2ResponsiveScrollActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
