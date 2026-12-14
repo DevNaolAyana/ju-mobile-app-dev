@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">MiniProjects</string>
+
+    <string name="main_title">Android Mini-Projects</string>
+    <string name="main_subtitle">Select a mini-project below to open it:</string>
+
+    <string name="title_project1">Project 1: Restaurant Tip &amp; Bill Splitter</string>
+    <string name="title_project2">Project 2: Interactive GPA &amp; Grade Calculator</string>
+    <string name="title_project3">Project 3: Real-Time Character &amp; Word Counter</string>
+    <string name="title_project4">Project 4: Temperature Converter (°C / °F / K)</string>
+    <string name="title_project5">Project 5: Adult BMI Calculator</string>
+</resources>
